@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+
+  --color-canvas-light: #F6F6F5;
+  --color-canvas-white: #FFFFFF;
+  --color-canvas-obsidian: #080808;
+  --color-canvas-ink: #0E0E0E;
+  --color-cyan-mist: #69A8B8;
+  --color-cyan-deep: #0E2A33;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F6F6F5;
+    color: #0D0D0D;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Studio editorial portrait harmonization */
+.studio-portrait-cyan {
+  filter: contrast(1.06) saturate(0.95);
+}
+
+.studio-portrait-motion-tint {
+  filter: contrast(1.08) saturate(0.82) hue-rotate(-14deg) brightness(0.96);
+}
+
+.studio-portrait-deep-teal {
+  filter: contrast(1.12) saturate(0.92) brightness(0.92);
+}
+
+/* Custom subtle scrollbars for drawers */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

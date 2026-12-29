@@ -1,0 +1,6 @@
+{
+  "name": "Logicstac Studio",
+  "description": "Independent small studio specializing in website design and development, app development, and logos and branding with transparent fixed-scope pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
